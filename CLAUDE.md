@@ -94,7 +94,7 @@ Die Namen unterscheiden sich um zwei Buchstaben. Wer sie verwechselt, bekommt ke
 
 **Alle Portale schreiben in dasselbe Mailchimp-Konto.** `mailchimp_entwurf.py` erkennt seine eigenen Kampagnen am Titel-Präfix `MVF OEGD-Newsletter`. Der Präfix muss sich **vollständig** von den Schwesterportalen unterscheiden: `datum_aus_titel()` prüft mit `startswith()`, ein bloßer Zusatz reicht nicht.
 
-Mailchimp-Gruppe dieses Portals: `group[00000][0]` („Studien Newsletter Oeffentliche Gesundheit"). **Gruppen-Nummern sind Identitäten, keine Beschriftungen** — wer eine umbenennt, verschiebt Menschen, nicht Wörter.
+Mailchimp-Gruppe dieses Portals, angelegt am 01.01.2027: `group[16164][8589934592]` („Studien Newsletter Öffentliche Gesundheit“), API-Kennung `b00d2b7d44`. **Gruppen-Nummern sind Identitäten, keine Beschriftungen**, wer eine umbenennt, verschiebt Menschen, nicht Wörter. Die API-Kennung ist die, die `anmeldung-zugang.php` auf dem MVF-Server im Block `INTERESSEN` unter dem Schlüssel `oegd` braucht.
 
 Die Anmeldeseite `newsletter.html` kennt diese Nummer seit dem 01.09.2026 nicht mehr. Sie sendet an den Anmelde-Endpunkt auf dem MVF-Server (`/anmeldung/anmeldung.php`, beschrieben in `mvf-server/anmeldung/LIESMICH.md` im Repo `knowledge-hubs`) und nennt dort nur den Schlüssel dieses Hubs: `oegd`. Welche Gruppe dahintersteht, weiß allein der Server — **ein Schlüssel, der nicht in seiner Zulassungsliste steht, wird abgewiesen.** Ein neuer Hub braucht deshalb drei Eintragungen in dieser Reihenfolge: Gruppe in Mailchimp, Kennung in `anmeldung-zugang.php`, Schlüssel hier.
 
