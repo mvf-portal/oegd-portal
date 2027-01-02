@@ -2435,9 +2435,70 @@ const DB = [
 
 // Momentaufnahme neuester Studien (PubMed, nach Datum sortiert) — deutsche Zusammenfassungen
 // === STUDIES-BLOCK-START (taeglich 06:00 Uhr von GitHub Actions ersetzt) ===
-const SNAP_DATE = "27. Dec. 2026, 16:35 Uhr";
+const SNAP_DATE = "2. Jan. 2027, 05:01 Uhr";
 const SNAP_STATUS = "neu";
-const STUDIES = [];
+const STUDIES = [
+  {
+    journal:"J Glob Health", year:"2026", pmid:"43261804",
+    author:"Mariani I et al.", pubdate:"31.12.2026",
+    added:"31.12.2026", doi:"10.7189/jogh.16.04464",
+    pubtype:["Journal Article"], errata:[],
+    title:"Massive Trainings- und Supervisionslücken in Mutter-Kind-Pflege in 13 europäischen Ländern",
+    sum:"Befragung von 4.198 Gesundheitsberufen aus 13 europäischen Ländern (Zypern, Kroatien, Deutschland, Frankreich, Griechenland, Norwegen, Österreich, Polen, Portugal, Schweiz, Schweden) zu Trainings-, Richtlinien- und Supervisionsmängeln.",
+    result:"81,5 % berichteten Defizite in Schulung zu Frauenrechten, 76,3 % zu informierter Zustimmung, 71,1 % zu Schmerzlinderung. Über 60 % fehlten Supervisionen für Routine- und Notfallpflege; Hebammen und Beschäftigte in öffentlichen Einrichtungen waren stärker betroffen.",
+    transfer:"13 europäische Länder, einschl. Deutschsprachiger Raum; Defizite in Kapazitätsentwicklung breit dokumentiert."
+  },
+  {
+    journal:"BMJ Open", year:"2026", pmid:"43254536",
+    author:"Svane JK et al.", pubdate:"29.12.2026",
+    added:"29.12.2026", doi:"10.1136/bmjopen-2025-112870",
+    pubtype:["Journal Article", "Clinical Trial Protocol"], errata:[],
+    title:"Digitale Schulung für Hospital-at-Home in Skandinavien: Protokoll einer randomisierten kontrollierten Studie",
+    sum:"Protokoll einer randomisierten kontrollierten Studie in Dänemark, Norwegen und Schweden zur Implementierungswirkung einer digitalen Schulung (NorDigHE) auf die Skalierung von Hospital-at-Home-Modellen in Krankenhausbereichen.",
+    result:"Primäres Outcome: Messbare Veränderung in HaH-Aktivität auf Organisationsebene. Sekundäre Outcomes: HaH-Wissen und -Motivation des Personals, Patiententage im Krankenhaus, Wiederaufnahmequoten, Sterblichkeit. Daten werden an Baseline, 3 und 6 Monaten, sowie 12 Monate (Interventionsgruppe) erhoben.",
+    transfer:"Skandinavien, staatliche Gesundheitssysteme; Implementierungsmechanismen in Regions-Settings relevant."
+  },
+  {
+    journal:"BMJ Open", year:"2026", pmid:"43243288",
+    author:"Singh P et al.", pubdate:"26.12.2026",
+    added:"26.12.2026", doi:"10.1136/bmjopen-2026-120341",
+    pubtype:["Journal Article"], errata:[],
+    title:"Englands Gemeindegesundheitsdienste für Kinder schrumpften um 28,4 Prozent (2011–2023)",
+    sum:"Longitudinalanalyse der Personalausstattung in englischen Gemeindegesundheitsdiensten für Kinder von 2011 bis 2023 mit bevölkerungsadjustierter Kapazitätsmessung pro Region.",
+    result:"Die bevölkerungsbereinigt verfügbaren Pflegefachkräfte sanken um 28,4 %; regionale Variation stieg dreifach (Südwesten −55,9 %, Südosten −15,2 %). Regionen mit höherem Deprivationsanteil hatten 2022 mehr Personal, aber weniger als der Bedarf erfordert.",
+    transfer:"England, NHS-Daten; zeigt Auseinanderklaffen von Bedarf und Ressourcen in dezentralisierten Systemen."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43264046",
+    author:"Agyapong B et al.", pubdate:"17.12.2026",
+    added:"01.01.2027", doi:"10.3389/fpubh.2026.1922303",
+    pubtype:["Journal Article"], errata:[],
+    title:"Psychiatrische Dienste in Gemeindeeinrichtungen für marginalisierte Bevölkerungen in Nova Scotia",
+    sum:"Deskriptive Implementierungsfall-Studie der Entwicklung, Organisation und Leistung des Nova Scotia Transcultural Mental Health Program, das psychiatrische Versorgung in Gemeindeeinrichtungen für von Rassismus, Armut und Homelessness betroffene Populationen anbietet.",
+    result:"Programm entwickelte sich von ehrenamtlicher Initiative zu provinziell finanziertem Service mit 1,0 FTE Arzt. 271 Personen erhielten ambulante Pflege (352 klinische Vorstellungen), 431 weitere durch assoziiertes Rapid-Access-Program. Beiträger berichteten wahrgenommene Vorteile, aber anhaltende Grenzen bei Arztkapazität, Dolmetschen und Kontinuität.",
+    transfer:"Kanada, öffentliches Gesundheitssystem; Governance-Befunde zu Community-Embedding von psychischer Gesundheit relevant."
+  },
+  {
+    journal:"Front Public Health", year:"2026", pmid:"43247752",
+    author:"Mahmoud EH et al.", pubdate:"11.12.2026",
+    added:"28.12.2026", doi:"10.3389/fpubh.2026.1984174",
+    pubtype:["Journal Article", "Review"], errata:[],
+    title:"Organisatorische und Kommunikationsbarrieren blockieren Präventivangebote für migrantische Frauen in Norwegen",
+    sum:"Narrative Synthese von 19 empirischen Studien aus Norwegen zu Kommunikation, Führung und Organisationsstrukturen, die Zugang zu Präventivdiensten für migrantische Frauen in der Mutter-Kind-Gesundheit beeinflussen.",
+    result:"Begrenzte Sprachkompetenz, fehlende professionelle Dolmetscherdienste und kulturell inkongruente Kommunikation erschwerten Zugang. Organisatorische Bedingungen (Dolmetscherbereitstellung, Konsultationsdauer, Kontinuität, Schulung, Serviceorganisation) bestimmten, ob Unterstützung konsistent verfügbar war; ohne lokale Führung blieben Ungleichheiten bestehen.",
+    transfer:"Norwegen, universelles Gesundheitssystem; Governance-Befunde zu Determinanten von Health Equity übertragbar."
+  },
+  {
+    journal:"Health Promot Int", year:"2026", pmid:"43237450",
+    author:"Mejsner SB et al.", pubdate:"31.10.2026",
+    added:"24.12.2026", doi:"10.1093/heapro/daag169",
+    pubtype:["Journal Article"], errata:[],
+    title:"Intersektorale Zusammenarbeit in Gesundheitsförderung: Dialogtreffen erhöhten Bereitschaft zur Kooperation in dänischen Kommunen",
+    sum:"Qualitative Analyse von 25 Dialogtreffen mit 63 kommunalen Beamten aus allen Abteilungen dänischer Gemeinden zur Förderung intersektoraler Zusammenarbeit im Projekt \"Our Healthy Community\".",
+    result:"Informelle Dialogtreffen halfen, organisatorische und kulturelle Unterschiede zwischen Abteilungen zu überwinden und Vertrauen zu schaffen. Strukturelle Faktoren und politische Unterstützung auf hoher Ebene waren jedoch essentiell für erfolgreiche Zusammenarbeit; Dialoge allein waren unzureichend.",
+    transfer:"Dänemark, kommunale Governance; Befunde zu Voraussetzungen von Health-in-All-Policies-Ansätzen übertragbar."
+  },
+];
 // === STUDIES-BLOCK-ENDE ===
 
 // Offene Foerderausschreibungen zum Thema — taeglich von scripts/radar_hinweis.py
@@ -2450,9 +2511,12 @@ const RADAR_FRISTEN = [];
 // === RADAR-BLOCK-ENDE ===
 
 // === ZULASSUNG-BLOCK-START (taeglich von GitHub Actions ersetzt) ===
-const ZUL_STAND = "";
+const ZUL_STAND = "01.01.2027";
 const ZUL_EIGENE = 0;
 const ZUL_GUTACHTEN = 0;
+const ZUL_ZULASSUNG = 0;
+const ZUL_FDA = 0;
+const ZUL_DIGA = 0;
 // === ZULASSUNG-BLOCK-ENDE ===
 
 // Beitraege aus dem MVF-Archiv zum Thema — taeglich von scripts/newsfeed.py
